@@ -1,0 +1,5 @@
+D:/Projects/c++/ing_practice/build/CMakeFiles/uno_core.dir
+D:/Projects/c++/ing_practice/build/CMakeFiles/uno.dir
+D:/Projects/c++/ing_practice/build/CMakeFiles/uno_tests.dir
+D:/Projects/c++/ing_practice/build/CMakeFiles/edit_cache.dir
+D:/Projects/c++/ing_practice/build/CMakeFiles/rebuild_cache.dir

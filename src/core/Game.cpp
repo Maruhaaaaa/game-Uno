@@ -8,7 +8,11 @@ Game::Game()
       direction(1),
       active_color(Color::Red),
       is_finished(false),
-      winner_index(0) {}
+      winner_index(0),
+      cards_to_draw(0),
+      forced_draw_card(Value::Plus_Two),
+      has_drawn_this_turn(false) {}
+      
 
 void Game::AddPlayer(const Player& player){
     players.push_back(player);
@@ -23,6 +27,10 @@ void Game::Start(){
     direction = 1;
     is_finished = false;
     winner_index = 0;
+
+    cards_to_draw = 0;
+    forced_draw_card = Value::Plus_Two;
+    has_drawn_this_turn = false;
 
     deck.init();
     deck.shuffle();
@@ -95,22 +103,47 @@ Color Game::ChooseBotColor(const Player & bot) const {
     return colors[best_index];
 }
 
+bool Game::CanPlayCard(std::size_t card_index) const {
+    if (is_finished){
+        return false;
+    }
+    const Player& current = players[current_player_index];
+    if (card_index >= current.GetHandSize()) {
+        return false;
+    }
+    const Card& candidate = current.GetHand()[card_index];
+    if (cards_to_draw > 0){
+        return candidate.getValue() == forced_draw_card;
+    }
+
+    if (has_drawn_this_turn){
+        if (card_index != current.GetHandSize() - 1) { return false; }
+        return candidate.Can_Play(GetTopCard(), active_color);
+    }
+    return candidate.Can_Play(GetTopCard(), active_color);
+}
+
+std::vector<std::size_t> Game::GetPlayableCardIndexes() const{
+    std::vector<std::size_t> result;
+    if (is_finished) { return result; }
+
+    const Player& current = players[current_player_index];
+    for (std::size_t i = 0; i < current.GetHandSize(); ++i) {
+        if (CanPlayCard(i)) {
+            result.push_back(i);
+        }
+    }
+    return result;
+}
+
 bool Game::PlayCard(std::size_t card_index, Color chosen_color){
-    if (is_finished) {
+    if (!CanPlayCard(card_index)){
         return false;
     }
     Player& current = players[current_player_index];
-    if (card_index >= current.GetHandSize()){
-        return false;
-    }
-
-    const Card& candidate = current.GetHand()[card_index];
-    if (!candidate.Can_Play(GetTopCard(), active_color)){
-        return false;
-    }
-
     Card played = current.PlayCard(card_index);
     discard_pile.push_back(played);
+    has_drawn_this_turn = false;
 
     if (played.getColor() == Color::Wild){
         active_color = chosen_color;
@@ -122,6 +155,7 @@ bool Game::PlayCard(std::size_t card_index, Color chosen_color){
     if (current.IsHandEmpty()) {
         is_finished = true;
         winner_index = current_player_index;
+        cards_to_draw = 0;
         return true;
     }
 
@@ -141,12 +175,12 @@ bool Game::PlayCard(std::size_t card_index, Color chosen_color){
         step = 2;
         break;
     case Value::Plus_Two:
-        step = 2;
-        TryDrawToPlayer(players[GetNextPlayerIndex()], 2);
+        cards_to_draw += 2;
+        forced_draw_card = Value::Plus_Two;
         break;
     case Value::Wild_Plus_Four:
-        step = 2;
-        TryDrawToPlayer(players[GetNextPlayerIndex()], 4);
+        cards_to_draw += 4;
+        forced_draw_card = Value::Wild_Plus_Four;
         break;
     default:
         break;
@@ -157,12 +191,37 @@ bool Game::PlayCard(std::size_t card_index, Color chosen_color){
 }
 
 bool Game::DrawCardForCurrentPlayer() {
-    if (is_finished){
+    if (is_finished || has_drawn_this_turn){
         return false;
     }
-    bool drawn = TryDrawToPlayer(players[current_player_index], 1);
+    Player& current = players[current_player_index];
+
+    if(cards_to_draw > 0){
+        bool drawn = TryDrawToPlayer(current, cards_to_draw);
+        cards_to_draw = 0;
+        current_player_index = GetNextPlayerIndex(); 
+        return drawn;
+    }
+
+    bool drawn = TryDrawToPlayer(current, 1);
+    if (!drawn){
+        current_player_index = GetNextPlayerIndex();
+        return false;
+    }
+    const Card& drawn_card = current.GetHand().back();
+    if (drawn_card.Can_Play(GetTopCard(), active_color)){
+        has_drawn_this_turn = true;
+        return true;
+    }
     current_player_index = GetNextPlayerIndex();
-    return drawn;
+    return true;
+}
+
+bool Game::PassTurn() {
+    if (is_finished || !has_drawn_this_turn){ return false; }
+    has_drawn_this_turn = false;
+    current_player_index = GetNextPlayerIndex();
+    return true;
 }
 
 void Game::PlayBotTurn() {
@@ -171,10 +230,14 @@ void Game::PlayBotTurn() {
     }
 
     Player &current = players[current_player_index];
-    std::vector<std::size_t> playable = current.GetPlayerAbleIndexes(GetTopCard(), active_color);
+    std::vector<std::size_t> playable = GetPlayableCardIndexes();
 
     if (playable.empty()){
         DrawCardForCurrentPlayer();
+        if (has_drawn_this_turn) {
+            Color chosen_color = ChooseBotColor(current);
+            PlayCard(current.GetHandSize() - 1, chosen_color); 
+        }
         return;
     }
     Color chosen_color = ChooseBotColor(current);
@@ -207,6 +270,14 @@ int Game::GetDirection() const {
 
 std::size_t Game::GetDeckSize() const {
   return deck.size();
+}
+
+int Game::GetDrawPenalty() const {
+  return cards_to_draw;
+}
+
+bool Game::HasDrawnThisTurn() const {
+  return has_drawn_this_turn;
 }
 
 bool Game::IsFinished() const {

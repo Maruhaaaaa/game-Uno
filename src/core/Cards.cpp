@@ -1,4 +1,4 @@
-#include "Cards.h"
+#include "core/Cards.h"
 
 bool Card::Can_Play(const Card& top_card, Color active_color) const{
     if (this->color == Color::Wild) {return true;}

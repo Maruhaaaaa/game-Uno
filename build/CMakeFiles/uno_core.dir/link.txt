@@ -1,0 +1,2 @@
+C:\msys64\ucrt64\bin\ar.exe qc libuno_core.a CMakeFiles/uno_core.dir/src/core/Cards.cpp.obj CMakeFiles/uno_core.dir/src/core/Deck.cpp.obj CMakeFiles/uno_core.dir/src/core/Player.cpp.obj CMakeFiles/uno_core.dir/src/core/Game.cpp.obj
+C:\msys64\ucrt64\bin\ranlib.exe libuno_core.a
