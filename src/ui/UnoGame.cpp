@@ -13,7 +13,7 @@ namespace {
 UnoWindow& GetWindow(Graph_lib::Address w) {
   return *static_cast<UnoWindow*>(static_cast<Fl_Widget*>(w)->window());
 }
-}  // namespace
+} 
 
 UnoWindow::UnoWindow()
     : Graph_lib::Window({100, 100}, cWindowWidth, cWindowHeight, "UNO"),

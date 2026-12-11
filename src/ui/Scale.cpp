@@ -36,7 +36,7 @@ class ResizeWatcher : public Fl_Widget {
   int last_w_;
   int last_h_;
 };
-}  // namespace
+} 
 
 Fl_Widget* CreateResizeWatcher(int x, int y, int w, int h,
                                Fl_Widget* owner_widget) {
