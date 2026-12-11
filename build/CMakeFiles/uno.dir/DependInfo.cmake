@@ -12,7 +12,10 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "D:/Projects/c++/ing_practice/lib/Graph_lib/Graph.cpp" "CMakeFiles/uno.dir/lib/Graph_lib/Graph.cpp.obj" "gcc" "CMakeFiles/uno.dir/lib/Graph_lib/Graph.cpp.obj.d"
   "D:/Projects/c++/ing_practice/lib/Graph_lib/Window.cpp" "CMakeFiles/uno.dir/lib/Graph_lib/Window.cpp.obj" "gcc" "CMakeFiles/uno.dir/lib/Graph_lib/Window.cpp.obj.d"
   "D:/Projects/c++/ing_practice/src/main.cpp" "CMakeFiles/uno.dir/src/main.cpp.obj" "gcc" "CMakeFiles/uno.dir/src/main.cpp.obj.d"
-  "D:/Projects/c++/ing_practice/src/ui/UnoWindow.cpp" "CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.obj" "gcc" "CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.obj.d"
+  "D:/Projects/c++/ing_practice/src/ui/Render.cpp" "CMakeFiles/uno.dir/src/ui/Render.cpp.obj" "gcc" "CMakeFiles/uno.dir/src/ui/Render.cpp.obj.d"
+  "D:/Projects/c++/ing_practice/src/ui/Scale.cpp" "CMakeFiles/uno.dir/src/ui/Scale.cpp.obj" "gcc" "CMakeFiles/uno.dir/src/ui/Scale.cpp.obj.d"
+  "D:/Projects/c++/ing_practice/src/ui/Shapes.cpp" "CMakeFiles/uno.dir/src/ui/Shapes.cpp.obj" "gcc" "CMakeFiles/uno.dir/src/ui/Shapes.cpp.obj.d"
+  "D:/Projects/c++/ing_practice/src/ui/UnoGame.cpp" "CMakeFiles/uno.dir/src/ui/UnoGame.cpp.obj" "gcc" "CMakeFiles/uno.dir/src/ui/UnoGame.cpp.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

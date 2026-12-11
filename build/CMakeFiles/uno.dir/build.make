@@ -86,26 +86,71 @@ CMakeFiles/uno.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/uno.dir/src/main.cpp.s"
 	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\Projects\c++\ing_practice\src\main.cpp -o CMakeFiles\uno.dir\src\main.cpp.s
 
-CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.obj: CMakeFiles/uno.dir/flags.make
-CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.obj: CMakeFiles/uno.dir/includes_CXX.rsp
-CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.obj: D:/Projects/c++/ing_practice/src/ui/UnoWindow.cpp
-CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.obj: CMakeFiles/uno.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\Projects\c++\ing_practice\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.obj"
-	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.obj -MF CMakeFiles\uno.dir\src\ui\UnoWindow.cpp.obj.d -o CMakeFiles\uno.dir\src\ui\UnoWindow.cpp.obj -c D:\Projects\c++\ing_practice\src\ui\UnoWindow.cpp
+CMakeFiles/uno.dir/src/ui/Render.cpp.obj: CMakeFiles/uno.dir/flags.make
+CMakeFiles/uno.dir/src/ui/Render.cpp.obj: CMakeFiles/uno.dir/includes_CXX.rsp
+CMakeFiles/uno.dir/src/ui/Render.cpp.obj: D:/Projects/c++/ing_practice/src/ui/Render.cpp
+CMakeFiles/uno.dir/src/ui/Render.cpp.obj: CMakeFiles/uno.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\Projects\c++\ing_practice\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/uno.dir/src/ui/Render.cpp.obj"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/uno.dir/src/ui/Render.cpp.obj -MF CMakeFiles\uno.dir\src\ui\Render.cpp.obj.d -o CMakeFiles\uno.dir\src\ui\Render.cpp.obj -c D:\Projects\c++\ing_practice\src\ui\Render.cpp
 
-CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.i"
-	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\Projects\c++\ing_practice\src\ui\UnoWindow.cpp > CMakeFiles\uno.dir\src\ui\UnoWindow.cpp.i
+CMakeFiles/uno.dir/src/ui/Render.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/uno.dir/src/ui/Render.cpp.i"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\Projects\c++\ing_practice\src\ui\Render.cpp > CMakeFiles\uno.dir\src\ui\Render.cpp.i
 
-CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.s"
-	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\Projects\c++\ing_practice\src\ui\UnoWindow.cpp -o CMakeFiles\uno.dir\src\ui\UnoWindow.cpp.s
+CMakeFiles/uno.dir/src/ui/Render.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/uno.dir/src/ui/Render.cpp.s"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\Projects\c++\ing_practice\src\ui\Render.cpp -o CMakeFiles\uno.dir\src\ui\Render.cpp.s
+
+CMakeFiles/uno.dir/src/ui/Scale.cpp.obj: CMakeFiles/uno.dir/flags.make
+CMakeFiles/uno.dir/src/ui/Scale.cpp.obj: CMakeFiles/uno.dir/includes_CXX.rsp
+CMakeFiles/uno.dir/src/ui/Scale.cpp.obj: D:/Projects/c++/ing_practice/src/ui/Scale.cpp
+CMakeFiles/uno.dir/src/ui/Scale.cpp.obj: CMakeFiles/uno.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\Projects\c++\ing_practice\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/uno.dir/src/ui/Scale.cpp.obj"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/uno.dir/src/ui/Scale.cpp.obj -MF CMakeFiles\uno.dir\src\ui\Scale.cpp.obj.d -o CMakeFiles\uno.dir\src\ui\Scale.cpp.obj -c D:\Projects\c++\ing_practice\src\ui\Scale.cpp
+
+CMakeFiles/uno.dir/src/ui/Scale.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/uno.dir/src/ui/Scale.cpp.i"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\Projects\c++\ing_practice\src\ui\Scale.cpp > CMakeFiles\uno.dir\src\ui\Scale.cpp.i
+
+CMakeFiles/uno.dir/src/ui/Scale.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/uno.dir/src/ui/Scale.cpp.s"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\Projects\c++\ing_practice\src\ui\Scale.cpp -o CMakeFiles\uno.dir\src\ui\Scale.cpp.s
+
+CMakeFiles/uno.dir/src/ui/Shapes.cpp.obj: CMakeFiles/uno.dir/flags.make
+CMakeFiles/uno.dir/src/ui/Shapes.cpp.obj: CMakeFiles/uno.dir/includes_CXX.rsp
+CMakeFiles/uno.dir/src/ui/Shapes.cpp.obj: D:/Projects/c++/ing_practice/src/ui/Shapes.cpp
+CMakeFiles/uno.dir/src/ui/Shapes.cpp.obj: CMakeFiles/uno.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\Projects\c++\ing_practice\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/uno.dir/src/ui/Shapes.cpp.obj"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/uno.dir/src/ui/Shapes.cpp.obj -MF CMakeFiles\uno.dir\src\ui\Shapes.cpp.obj.d -o CMakeFiles\uno.dir\src\ui\Shapes.cpp.obj -c D:\Projects\c++\ing_practice\src\ui\Shapes.cpp
+
+CMakeFiles/uno.dir/src/ui/Shapes.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/uno.dir/src/ui/Shapes.cpp.i"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\Projects\c++\ing_practice\src\ui\Shapes.cpp > CMakeFiles\uno.dir\src\ui\Shapes.cpp.i
+
+CMakeFiles/uno.dir/src/ui/Shapes.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/uno.dir/src/ui/Shapes.cpp.s"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\Projects\c++\ing_practice\src\ui\Shapes.cpp -o CMakeFiles\uno.dir\src\ui\Shapes.cpp.s
+
+CMakeFiles/uno.dir/src/ui/UnoGame.cpp.obj: CMakeFiles/uno.dir/flags.make
+CMakeFiles/uno.dir/src/ui/UnoGame.cpp.obj: CMakeFiles/uno.dir/includes_CXX.rsp
+CMakeFiles/uno.dir/src/ui/UnoGame.cpp.obj: D:/Projects/c++/ing_practice/src/ui/UnoGame.cpp
+CMakeFiles/uno.dir/src/ui/UnoGame.cpp.obj: CMakeFiles/uno.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\Projects\c++\ing_practice\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/uno.dir/src/ui/UnoGame.cpp.obj"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/uno.dir/src/ui/UnoGame.cpp.obj -MF CMakeFiles\uno.dir\src\ui\UnoGame.cpp.obj.d -o CMakeFiles\uno.dir\src\ui\UnoGame.cpp.obj -c D:\Projects\c++\ing_practice\src\ui\UnoGame.cpp
+
+CMakeFiles/uno.dir/src/ui/UnoGame.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/uno.dir/src/ui/UnoGame.cpp.i"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\Projects\c++\ing_practice\src\ui\UnoGame.cpp > CMakeFiles\uno.dir\src\ui\UnoGame.cpp.i
+
+CMakeFiles/uno.dir/src/ui/UnoGame.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/uno.dir/src/ui/UnoGame.cpp.s"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\Projects\c++\ing_practice\src\ui\UnoGame.cpp -o CMakeFiles\uno.dir\src\ui\UnoGame.cpp.s
 
 CMakeFiles/uno.dir/lib/Graph_lib/GUI.cpp.obj: CMakeFiles/uno.dir/flags.make
 CMakeFiles/uno.dir/lib/Graph_lib/GUI.cpp.obj: CMakeFiles/uno.dir/includes_CXX.rsp
 CMakeFiles/uno.dir/lib/Graph_lib/GUI.cpp.obj: D:/Projects/c++/ing_practice/lib/Graph_lib/GUI.cpp
 CMakeFiles/uno.dir/lib/Graph_lib/GUI.cpp.obj: CMakeFiles/uno.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\Projects\c++\ing_practice\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/uno.dir/lib/Graph_lib/GUI.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\Projects\c++\ing_practice\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/uno.dir/lib/Graph_lib/GUI.cpp.obj"
 	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/uno.dir/lib/Graph_lib/GUI.cpp.obj -MF CMakeFiles\uno.dir\lib\Graph_lib\GUI.cpp.obj.d -o CMakeFiles\uno.dir\lib\Graph_lib\GUI.cpp.obj -c D:\Projects\c++\ing_practice\lib\Graph_lib\GUI.cpp
 
 CMakeFiles/uno.dir/lib/Graph_lib/GUI.cpp.i: cmake_force
@@ -120,7 +165,7 @@ CMakeFiles/uno.dir/lib/Graph_lib/Graph.cpp.obj: CMakeFiles/uno.dir/flags.make
 CMakeFiles/uno.dir/lib/Graph_lib/Graph.cpp.obj: CMakeFiles/uno.dir/includes_CXX.rsp
 CMakeFiles/uno.dir/lib/Graph_lib/Graph.cpp.obj: D:/Projects/c++/ing_practice/lib/Graph_lib/Graph.cpp
 CMakeFiles/uno.dir/lib/Graph_lib/Graph.cpp.obj: CMakeFiles/uno.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\Projects\c++\ing_practice\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/uno.dir/lib/Graph_lib/Graph.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\Projects\c++\ing_practice\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/uno.dir/lib/Graph_lib/Graph.cpp.obj"
 	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/uno.dir/lib/Graph_lib/Graph.cpp.obj -MF CMakeFiles\uno.dir\lib\Graph_lib\Graph.cpp.obj.d -o CMakeFiles\uno.dir\lib\Graph_lib\Graph.cpp.obj -c D:\Projects\c++\ing_practice\lib\Graph_lib\Graph.cpp
 
 CMakeFiles/uno.dir/lib/Graph_lib/Graph.cpp.i: cmake_force
@@ -135,7 +180,7 @@ CMakeFiles/uno.dir/lib/Graph_lib/Window.cpp.obj: CMakeFiles/uno.dir/flags.make
 CMakeFiles/uno.dir/lib/Graph_lib/Window.cpp.obj: CMakeFiles/uno.dir/includes_CXX.rsp
 CMakeFiles/uno.dir/lib/Graph_lib/Window.cpp.obj: D:/Projects/c++/ing_practice/lib/Graph_lib/Window.cpp
 CMakeFiles/uno.dir/lib/Graph_lib/Window.cpp.obj: CMakeFiles/uno.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\Projects\c++\ing_practice\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/uno.dir/lib/Graph_lib/Window.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\Projects\c++\ing_practice\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/uno.dir/lib/Graph_lib/Window.cpp.obj"
 	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/uno.dir/lib/Graph_lib/Window.cpp.obj -MF CMakeFiles\uno.dir\lib\Graph_lib\Window.cpp.obj.d -o CMakeFiles\uno.dir\lib\Graph_lib\Window.cpp.obj -c D:\Projects\c++\ing_practice\lib\Graph_lib\Window.cpp
 
 CMakeFiles/uno.dir/lib/Graph_lib/Window.cpp.i: cmake_force
@@ -149,7 +194,10 @@ CMakeFiles/uno.dir/lib/Graph_lib/Window.cpp.s: cmake_force
 # Object files for target uno
 uno_OBJECTS = \
 "CMakeFiles/uno.dir/src/main.cpp.obj" \
-"CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.obj" \
+"CMakeFiles/uno.dir/src/ui/Render.cpp.obj" \
+"CMakeFiles/uno.dir/src/ui/Scale.cpp.obj" \
+"CMakeFiles/uno.dir/src/ui/Shapes.cpp.obj" \
+"CMakeFiles/uno.dir/src/ui/UnoGame.cpp.obj" \
 "CMakeFiles/uno.dir/lib/Graph_lib/GUI.cpp.obj" \
 "CMakeFiles/uno.dir/lib/Graph_lib/Graph.cpp.obj" \
 "CMakeFiles/uno.dir/lib/Graph_lib/Window.cpp.obj"
@@ -158,7 +206,10 @@ uno_OBJECTS = \
 uno_EXTERNAL_OBJECTS =
 
 uno.exe: CMakeFiles/uno.dir/src/main.cpp.obj
-uno.exe: CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.obj
+uno.exe: CMakeFiles/uno.dir/src/ui/Render.cpp.obj
+uno.exe: CMakeFiles/uno.dir/src/ui/Scale.cpp.obj
+uno.exe: CMakeFiles/uno.dir/src/ui/Shapes.cpp.obj
+uno.exe: CMakeFiles/uno.dir/src/ui/UnoGame.cpp.obj
 uno.exe: CMakeFiles/uno.dir/lib/Graph_lib/GUI.cpp.obj
 uno.exe: CMakeFiles/uno.dir/lib/Graph_lib/Graph.cpp.obj
 uno.exe: CMakeFiles/uno.dir/lib/Graph_lib/Window.cpp.obj
@@ -170,7 +221,7 @@ uno.exe: C:/msys64/ucrt64/lib/libfltk.dll.a
 uno.exe: CMakeFiles/uno.dir/linkLibs.rsp
 uno.exe: CMakeFiles/uno.dir/objects1.rsp
 uno.exe: CMakeFiles/uno.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\Projects\c++\ing_practice\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable uno.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\Projects\c++\ing_practice\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX executable uno.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\uno.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

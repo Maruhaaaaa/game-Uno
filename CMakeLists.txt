@@ -25,9 +25,13 @@ file(GLOB GRAPH_LIB_SOURCES
 
 add_executable(uno
   src/main.cpp
-  src/ui/UnoWindow.cpp
+  src/ui/Render.cpp
+  src/ui/Scale.cpp
+  src/ui/Shapes.cpp
+  src/ui/UnoGame.cpp
   ${GRAPH_LIB_SOURCES}
 )
+
 target_include_directories(uno PRIVATE
   ${CMAKE_CURRENT_SOURCE_DIR}/include
   ${CMAKE_CURRENT_SOURCE_DIR}/lib

@@ -346,29 +346,101 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
-src/ui/UnoWindow.obj: src/ui/UnoWindow.cpp.obj
-.PHONY : src/ui/UnoWindow.obj
+src/ui/Render.obj: src/ui/Render.cpp.obj
+.PHONY : src/ui/Render.obj
 
 # target to build an object file
-src/ui/UnoWindow.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.obj
-.PHONY : src/ui/UnoWindow.cpp.obj
+src/ui/Render.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/Render.cpp.obj
+.PHONY : src/ui/Render.cpp.obj
 
-src/ui/UnoWindow.i: src/ui/UnoWindow.cpp.i
-.PHONY : src/ui/UnoWindow.i
+src/ui/Render.i: src/ui/Render.cpp.i
+.PHONY : src/ui/Render.i
 
 # target to preprocess a source file
-src/ui/UnoWindow.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.i
-.PHONY : src/ui/UnoWindow.cpp.i
+src/ui/Render.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/Render.cpp.i
+.PHONY : src/ui/Render.cpp.i
 
-src/ui/UnoWindow.s: src/ui/UnoWindow.cpp.s
-.PHONY : src/ui/UnoWindow.s
+src/ui/Render.s: src/ui/Render.cpp.s
+.PHONY : src/ui/Render.s
 
 # target to generate assembly for a file
-src/ui/UnoWindow.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.s
-.PHONY : src/ui/UnoWindow.cpp.s
+src/ui/Render.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/Render.cpp.s
+.PHONY : src/ui/Render.cpp.s
+
+src/ui/Scale.obj: src/ui/Scale.cpp.obj
+.PHONY : src/ui/Scale.obj
+
+# target to build an object file
+src/ui/Scale.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/Scale.cpp.obj
+.PHONY : src/ui/Scale.cpp.obj
+
+src/ui/Scale.i: src/ui/Scale.cpp.i
+.PHONY : src/ui/Scale.i
+
+# target to preprocess a source file
+src/ui/Scale.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/Scale.cpp.i
+.PHONY : src/ui/Scale.cpp.i
+
+src/ui/Scale.s: src/ui/Scale.cpp.s
+.PHONY : src/ui/Scale.s
+
+# target to generate assembly for a file
+src/ui/Scale.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/Scale.cpp.s
+.PHONY : src/ui/Scale.cpp.s
+
+src/ui/Shapes.obj: src/ui/Shapes.cpp.obj
+.PHONY : src/ui/Shapes.obj
+
+# target to build an object file
+src/ui/Shapes.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/Shapes.cpp.obj
+.PHONY : src/ui/Shapes.cpp.obj
+
+src/ui/Shapes.i: src/ui/Shapes.cpp.i
+.PHONY : src/ui/Shapes.i
+
+# target to preprocess a source file
+src/ui/Shapes.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/Shapes.cpp.i
+.PHONY : src/ui/Shapes.cpp.i
+
+src/ui/Shapes.s: src/ui/Shapes.cpp.s
+.PHONY : src/ui/Shapes.s
+
+# target to generate assembly for a file
+src/ui/Shapes.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/Shapes.cpp.s
+.PHONY : src/ui/Shapes.cpp.s
+
+src/ui/UnoGame.obj: src/ui/UnoGame.cpp.obj
+.PHONY : src/ui/UnoGame.obj
+
+# target to build an object file
+src/ui/UnoGame.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/UnoGame.cpp.obj
+.PHONY : src/ui/UnoGame.cpp.obj
+
+src/ui/UnoGame.i: src/ui/UnoGame.cpp.i
+.PHONY : src/ui/UnoGame.i
+
+# target to preprocess a source file
+src/ui/UnoGame.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/UnoGame.cpp.i
+.PHONY : src/ui/UnoGame.cpp.i
+
+src/ui/UnoGame.s: src/ui/UnoGame.cpp.s
+.PHONY : src/ui/UnoGame.s
+
+# target to generate assembly for a file
+src/ui/UnoGame.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/UnoGame.cpp.s
+.PHONY : src/ui/UnoGame.cpp.s
 
 tests/test.obj: tests/test.cpp.obj
 .PHONY : tests/test.obj
@@ -429,9 +501,18 @@ help:
 	@echo ... src/main.obj
 	@echo ... src/main.i
 	@echo ... src/main.s
-	@echo ... src/ui/UnoWindow.obj
-	@echo ... src/ui/UnoWindow.i
-	@echo ... src/ui/UnoWindow.s
+	@echo ... src/ui/Render.obj
+	@echo ... src/ui/Render.i
+	@echo ... src/ui/Render.s
+	@echo ... src/ui/Scale.obj
+	@echo ... src/ui/Scale.i
+	@echo ... src/ui/Scale.s
+	@echo ... src/ui/Shapes.obj
+	@echo ... src/ui/Shapes.i
+	@echo ... src/ui/Shapes.s
+	@echo ... src/ui/UnoGame.obj
+	@echo ... src/ui/UnoGame.i
+	@echo ... src/ui/UnoGame.s
 	@echo ... tests/test.obj
 	@echo ... tests/test.i
 	@echo ... tests/test.s
