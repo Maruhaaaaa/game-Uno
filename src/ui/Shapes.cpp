@@ -42,7 +42,7 @@ void UnoWindow::DrawCard(int x, int y, const Card& card, bool playable) {
   auto outer = std::make_unique<Graph_lib::Rectangle>(
       Graph_lib::Point{x, y}, card_w, card_h);
   outer->set_fill_color(Graph_lib::Color::white);
-  outer->set_color(playable ? Graph_lib::Color::yellow
+  outer->set_color(playable ? Graph_lib::Color::green
                             : Graph_lib::Color::black);
   AddShape(std::move(outer));
 
@@ -95,7 +95,7 @@ void UnoWindow::DrawCard(int x, int y, const Card& card, bool playable) {
   center_txt->set_color(center_text_color);
   AddShape(std::move(center_txt));
 
-  Graph_lib::Color corner_color = (card.getColor() == Color::Yellow)
+  Graph_lib::Color corner_color = (card.getColor() == Color::Yellow || card.getColor() == Color::Green)
                                       ? Graph_lib::Color::black
                                       : Graph_lib::Color::white;
 

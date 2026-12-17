@@ -1,7 +1,7 @@
 CMakeFiles/uno_core.dir/src/core/Deck.cpp.obj: \
  D:\Projects\c++\ing_practice\src\core\Deck.cpp \
  D:/Projects/c++/ing_practice/include/core/Deck.h \
- D:/Projects/c++/ing_practice/include/core/Cards.h \
+ D:/Projects/c++/ing_practice/include/core/Card.h \
  C:/msys64/ucrt64/include/c++/16.2.0/string \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/requires_hosted.h \
  C:/msys64/ucrt64/include/c++/16.2.0/x86_64-w64-mingw32/bits/c++config.h \

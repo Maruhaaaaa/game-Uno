@@ -3,7 +3,7 @@
 #include <stdexcept>
 #include <vector>
 
-#include "core/Cards.h"
+#include "core/Card.h"
 #include "core/Deck.h"
 #include "core/Game.h"
 #include "core/Player.h"

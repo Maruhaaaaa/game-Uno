@@ -248,7 +248,7 @@ CMakeFiles/uno.dir/src/main.cpp.obj: \
  C:/msys64/ucrt64/include/c++/16.2.0/pstl/glue_memory_defs.h \
  C:/msys64/ucrt64/include/c++/16.2.0/pstl/execution_defs.h \
  D:/Projects/c++/ing_practice/include/core/Game.h \
- D:/Projects/c++/ing_practice/include/core/Cards.h \
+ D:/Projects/c++/ing_practice/include/core/Card.h \
  D:/Projects/c++/ing_practice/include/core/Deck.h \
  C:/msys64/ucrt64/include/c++/16.2.0/random \
  C:/msys64/ucrt64/include/c++/16.2.0/cstdint \

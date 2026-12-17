@@ -4,7 +4,7 @@
 #include <string>
 #include <vector>
 
-#include "core/Cards.h"
+#include "core/Card.h"
 
 class Player {
 private:

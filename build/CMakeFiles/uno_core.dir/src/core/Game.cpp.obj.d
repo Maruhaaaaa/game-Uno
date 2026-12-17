@@ -70,7 +70,7 @@ CMakeFiles/uno_core.dir/src/core/Game.cpp.obj: \
  C:/msys64/ucrt64/include/c++/16.2.0/tuple \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/invoke.h \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/ranges_util.h \
- D:/Projects/c++/ing_practice/include/core/Cards.h \
+ D:/Projects/c++/ing_practice/include/core/Card.h \
  C:/msys64/ucrt64/include/c++/16.2.0/string \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/stringfwd.h \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/char_traits.h \

@@ -167,7 +167,7 @@ CMakeFiles/uno_tests.dir/tests/test.cpp.obj: \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/stl_vector.h \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/stl_bvector.h \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/vector.tcc \
- D:/Projects/c++/ing_practice/include/core/Cards.h \
+ D:/Projects/c++/ing_practice/include/core/Card.h \
  D:/Projects/c++/ing_practice/include/core/Deck.h \
  C:/msys64/ucrt64/include/c++/16.2.0/random \
  C:/msys64/ucrt64/include/c++/16.2.0/cmath \

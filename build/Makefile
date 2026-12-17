@@ -226,29 +226,29 @@ lib/Graph_lib/Window.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/lib/Graph_lib/Window.cpp.s
 .PHONY : lib/Graph_lib/Window.cpp.s
 
-src/core/Cards.obj: src/core/Cards.cpp.obj
-.PHONY : src/core/Cards.obj
+src/core/Card.obj: src/core/Card.cpp.obj
+.PHONY : src/core/Card.obj
 
 # target to build an object file
-src/core/Cards.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno_core.dir\build.make CMakeFiles/uno_core.dir/src/core/Cards.cpp.obj
-.PHONY : src/core/Cards.cpp.obj
+src/core/Card.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno_core.dir\build.make CMakeFiles/uno_core.dir/src/core/Card.cpp.obj
+.PHONY : src/core/Card.cpp.obj
 
-src/core/Cards.i: src/core/Cards.cpp.i
-.PHONY : src/core/Cards.i
+src/core/Card.i: src/core/Card.cpp.i
+.PHONY : src/core/Card.i
 
 # target to preprocess a source file
-src/core/Cards.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno_core.dir\build.make CMakeFiles/uno_core.dir/src/core/Cards.cpp.i
-.PHONY : src/core/Cards.cpp.i
+src/core/Card.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno_core.dir\build.make CMakeFiles/uno_core.dir/src/core/Card.cpp.i
+.PHONY : src/core/Card.cpp.i
 
-src/core/Cards.s: src/core/Cards.cpp.s
-.PHONY : src/core/Cards.s
+src/core/Card.s: src/core/Card.cpp.s
+.PHONY : src/core/Card.s
 
 # target to generate assembly for a file
-src/core/Cards.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno_core.dir\build.make CMakeFiles/uno_core.dir/src/core/Cards.cpp.s
-.PHONY : src/core/Cards.cpp.s
+src/core/Card.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno_core.dir\build.make CMakeFiles/uno_core.dir/src/core/Card.cpp.s
+.PHONY : src/core/Card.cpp.s
 
 src/core/Deck.obj: src/core/Deck.cpp.obj
 .PHONY : src/core/Deck.obj
@@ -418,29 +418,29 @@ src/ui/Shapes.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/Shapes.cpp.s
 .PHONY : src/ui/Shapes.cpp.s
 
-src/ui/UnoGame.obj: src/ui/UnoGame.cpp.obj
-.PHONY : src/ui/UnoGame.obj
+src/ui/UnoWindow.obj: src/ui/UnoWindow.cpp.obj
+.PHONY : src/ui/UnoWindow.obj
 
 # target to build an object file
-src/ui/UnoGame.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/UnoGame.cpp.obj
-.PHONY : src/ui/UnoGame.cpp.obj
+src/ui/UnoWindow.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.obj
+.PHONY : src/ui/UnoWindow.cpp.obj
 
-src/ui/UnoGame.i: src/ui/UnoGame.cpp.i
-.PHONY : src/ui/UnoGame.i
+src/ui/UnoWindow.i: src/ui/UnoWindow.cpp.i
+.PHONY : src/ui/UnoWindow.i
 
 # target to preprocess a source file
-src/ui/UnoGame.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/UnoGame.cpp.i
-.PHONY : src/ui/UnoGame.cpp.i
+src/ui/UnoWindow.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.i
+.PHONY : src/ui/UnoWindow.cpp.i
 
-src/ui/UnoGame.s: src/ui/UnoGame.cpp.s
-.PHONY : src/ui/UnoGame.s
+src/ui/UnoWindow.s: src/ui/UnoWindow.cpp.s
+.PHONY : src/ui/UnoWindow.s
 
 # target to generate assembly for a file
-src/ui/UnoGame.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/UnoGame.cpp.s
-.PHONY : src/ui/UnoGame.cpp.s
+src/ui/UnoWindow.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\uno.dir\build.make CMakeFiles/uno.dir/src/ui/UnoWindow.cpp.s
+.PHONY : src/ui/UnoWindow.cpp.s
 
 tests/test.obj: tests/test.cpp.obj
 .PHONY : tests/test.obj
@@ -486,9 +486,9 @@ help:
 	@echo ... lib/Graph_lib/Window.obj
 	@echo ... lib/Graph_lib/Window.i
 	@echo ... lib/Graph_lib/Window.s
-	@echo ... src/core/Cards.obj
-	@echo ... src/core/Cards.i
-	@echo ... src/core/Cards.s
+	@echo ... src/core/Card.obj
+	@echo ... src/core/Card.i
+	@echo ... src/core/Card.s
 	@echo ... src/core/Deck.obj
 	@echo ... src/core/Deck.i
 	@echo ... src/core/Deck.s
@@ -510,9 +510,9 @@ help:
 	@echo ... src/ui/Shapes.obj
 	@echo ... src/ui/Shapes.i
 	@echo ... src/ui/Shapes.s
-	@echo ... src/ui/UnoGame.obj
-	@echo ... src/ui/UnoGame.i
-	@echo ... src/ui/UnoGame.s
+	@echo ... src/ui/UnoWindow.obj
+	@echo ... src/ui/UnoWindow.i
+	@echo ... src/ui/UnoWindow.s
 	@echo ... tests/test.obj
 	@echo ... tests/test.i
 	@echo ... tests/test.s

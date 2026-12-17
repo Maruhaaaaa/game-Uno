@@ -1,4 +1,4 @@
-#include "core/Cards.h"
+#include "core/Card.h"
 
 bool Card::Can_Play(const Card& top_card, Color active_color) const{
     if (this->color == Color::Wild) {return true;}
@@ -15,7 +15,7 @@ std::string Card::Data_card() const{
     case Color::Red: color_str = "Red"; break;
     case Color::Wild: color_str = "Wild"; break;
     };
-
+ 
     std::string value_str;
     switch (value)
     {

@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/uno_core.dir/src/core/Cards.cpp.obj"
-  "CMakeFiles/uno_core.dir/src/core/Cards.cpp.obj.d"
+  "CMakeFiles/uno_core.dir/src/core/Card.cpp.obj"
+  "CMakeFiles/uno_core.dir/src/core/Card.cpp.obj.d"
   "CMakeFiles/uno_core.dir/src/core/Deck.cpp.obj"
   "CMakeFiles/uno_core.dir/src/core/Deck.cpp.obj.d"
   "CMakeFiles/uno_core.dir/src/core/Game.cpp.obj"

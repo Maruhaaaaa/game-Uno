@@ -10,7 +10,7 @@ set(FLTK_SKIP_FLUID TRUE)
 find_package(FLTK REQUIRED)
 
 add_library(uno_core STATIC
-  src/core/Cards.cpp
+  src/core/Card.cpp
   src/core/Deck.cpp
   src/core/Player.cpp
   src/core/Game.cpp
@@ -28,7 +28,7 @@ add_executable(uno
   src/ui/Render.cpp
   src/ui/Scale.cpp
   src/ui/Shapes.cpp
-  src/ui/UnoGame.cpp
+  src/ui/UnoWindow.cpp
   ${GRAPH_LIB_SOURCES}
 )
 

@@ -120,7 +120,7 @@ CMakeFiles/uno_core.dir/src/core/Player.cpp.obj: \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/stl_vector.h \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/stl_bvector.h \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/vector.tcc \
- D:/Projects/c++/ing_practice/include/core/Cards.h \
+ D:/Projects/c++/ing_practice/include/core/Card.h \
  C:/msys64/ucrt64/include/c++/16.2.0/stdexcept \
  C:/msys64/ucrt64/include/c++/16.2.0/exception \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/exception_ptr.h \

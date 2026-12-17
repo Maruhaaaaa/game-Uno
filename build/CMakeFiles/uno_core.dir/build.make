@@ -71,20 +71,20 @@ include CMakeFiles/uno_core.dir/flags.make
 CMakeFiles/uno_core.dir/codegen:
 .PHONY : CMakeFiles/uno_core.dir/codegen
 
-CMakeFiles/uno_core.dir/src/core/Cards.cpp.obj: CMakeFiles/uno_core.dir/flags.make
-CMakeFiles/uno_core.dir/src/core/Cards.cpp.obj: CMakeFiles/uno_core.dir/includes_CXX.rsp
-CMakeFiles/uno_core.dir/src/core/Cards.cpp.obj: D:/Projects/c++/ing_practice/src/core/Cards.cpp
-CMakeFiles/uno_core.dir/src/core/Cards.cpp.obj: CMakeFiles/uno_core.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\Projects\c++\ing_practice\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/uno_core.dir/src/core/Cards.cpp.obj"
-	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/uno_core.dir/src/core/Cards.cpp.obj -MF CMakeFiles\uno_core.dir\src\core\Cards.cpp.obj.d -o CMakeFiles\uno_core.dir\src\core\Cards.cpp.obj -c D:\Projects\c++\ing_practice\src\core\Cards.cpp
+CMakeFiles/uno_core.dir/src/core/Card.cpp.obj: CMakeFiles/uno_core.dir/flags.make
+CMakeFiles/uno_core.dir/src/core/Card.cpp.obj: CMakeFiles/uno_core.dir/includes_CXX.rsp
+CMakeFiles/uno_core.dir/src/core/Card.cpp.obj: D:/Projects/c++/ing_practice/src/core/Card.cpp
+CMakeFiles/uno_core.dir/src/core/Card.cpp.obj: CMakeFiles/uno_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\Projects\c++\ing_practice\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/uno_core.dir/src/core/Card.cpp.obj"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/uno_core.dir/src/core/Card.cpp.obj -MF CMakeFiles\uno_core.dir\src\core\Card.cpp.obj.d -o CMakeFiles\uno_core.dir\src\core\Card.cpp.obj -c D:\Projects\c++\ing_practice\src\core\Card.cpp
 
-CMakeFiles/uno_core.dir/src/core/Cards.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/uno_core.dir/src/core/Cards.cpp.i"
-	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\Projects\c++\ing_practice\src\core\Cards.cpp > CMakeFiles\uno_core.dir\src\core\Cards.cpp.i
+CMakeFiles/uno_core.dir/src/core/Card.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/uno_core.dir/src/core/Card.cpp.i"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\Projects\c++\ing_practice\src\core\Card.cpp > CMakeFiles\uno_core.dir\src\core\Card.cpp.i
 
-CMakeFiles/uno_core.dir/src/core/Cards.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/uno_core.dir/src/core/Cards.cpp.s"
-	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\Projects\c++\ing_practice\src\core\Cards.cpp -o CMakeFiles\uno_core.dir\src\core\Cards.cpp.s
+CMakeFiles/uno_core.dir/src/core/Card.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/uno_core.dir/src/core/Card.cpp.s"
+	C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\Projects\c++\ing_practice\src\core\Card.cpp -o CMakeFiles\uno_core.dir\src\core\Card.cpp.s
 
 CMakeFiles/uno_core.dir/src/core/Deck.cpp.obj: CMakeFiles/uno_core.dir/flags.make
 CMakeFiles/uno_core.dir/src/core/Deck.cpp.obj: CMakeFiles/uno_core.dir/includes_CXX.rsp
@@ -133,7 +133,7 @@ CMakeFiles/uno_core.dir/src/core/Game.cpp.s: cmake_force
 
 # Object files for target uno_core
 uno_core_OBJECTS = \
-"CMakeFiles/uno_core.dir/src/core/Cards.cpp.obj" \
+"CMakeFiles/uno_core.dir/src/core/Card.cpp.obj" \
 "CMakeFiles/uno_core.dir/src/core/Deck.cpp.obj" \
 "CMakeFiles/uno_core.dir/src/core/Player.cpp.obj" \
 "CMakeFiles/uno_core.dir/src/core/Game.cpp.obj"
@@ -141,7 +141,7 @@ uno_core_OBJECTS = \
 # External object files for target uno_core
 uno_core_EXTERNAL_OBJECTS =
 
-libuno_core.a: CMakeFiles/uno_core.dir/src/core/Cards.cpp.obj
+libuno_core.a: CMakeFiles/uno_core.dir/src/core/Card.cpp.obj
 libuno_core.a: CMakeFiles/uno_core.dir/src/core/Deck.cpp.obj
 libuno_core.a: CMakeFiles/uno_core.dir/src/core/Player.cpp.obj
 libuno_core.a: CMakeFiles/uno_core.dir/src/core/Game.cpp.obj

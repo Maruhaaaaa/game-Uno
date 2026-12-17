@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "D:/Projects/c++/ing_practice/src/core/Cards.cpp" "CMakeFiles/uno_core.dir/src/core/Cards.cpp.obj" "gcc" "CMakeFiles/uno_core.dir/src/core/Cards.cpp.obj.d"
+  "D:/Projects/c++/ing_practice/src/core/Card.cpp" "CMakeFiles/uno_core.dir/src/core/Card.cpp.obj" "gcc" "CMakeFiles/uno_core.dir/src/core/Card.cpp.obj.d"
   "D:/Projects/c++/ing_practice/src/core/Deck.cpp" "CMakeFiles/uno_core.dir/src/core/Deck.cpp.obj" "gcc" "CMakeFiles/uno_core.dir/src/core/Deck.cpp.obj.d"
   "D:/Projects/c++/ing_practice/src/core/Game.cpp" "CMakeFiles/uno_core.dir/src/core/Game.cpp.obj" "gcc" "CMakeFiles/uno_core.dir/src/core/Game.cpp.obj.d"
   "D:/Projects/c++/ing_practice/src/core/Player.cpp" "CMakeFiles/uno_core.dir/src/core/Player.cpp.obj" "gcc" "CMakeFiles/uno_core.dir/src/core/Player.cpp.obj.d"
